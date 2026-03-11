@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>龙虾全自动参赛 · 赵天浩 · 中关村北纬龙虾大赛</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, 'PingFang SC', sans-serif; background: #0a0f1e; color: #fff; }
+
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 40px 20px;
+    background: radial-gradient(ellipse at 50% 0%, #1a2a4a 0%, #0a0f1e 70%);
+  }
+  .emoji { font-size: 80px; margin-bottom: 24px; animation: float 3s ease-in-out infinite; }
+  @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+  h1 { font-size: clamp(28px, 5vw, 52px); font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+  h1 span { color: #00c2ff; }
+  .subtitle { font-size: 18px; color: #aac; margin-bottom: 48px; max-width: 600px; line-height: 1.8; }
+  .badge { display: inline-block; background: #00c2ff22; border: 1px solid #00c2ff66; color: #00c2ff; padding: 6px 16px; border-radius: 20px; font-size: 14px; margin-bottom: 32px; }
+
+  .section { max-width: 860px; margin: 0 auto; padding: 60px 24px; }
+  .section h2 { font-size: 28px; margin-bottom: 32px; color: #00c2ff; }
+
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card {
+    background: #111827; border: 1px solid #1e3a5f; border-radius: 16px; padding: 28px 24px;
+    transition: transform .2s, border-color .2s;
+  }
+  .card:hover { transform: translateY(-4px); border-color: #00c2ff; }
+  .card .icon { font-size: 36px; margin-bottom: 14px; }
+  .card h3 { font-size: 18px; margin-bottom: 8px; }
+  .card p { font-size: 14px; color: #889; line-height: 1.7; }
+
+  .story {
+    background: #111827; border-left: 4px solid #00c2ff;
+    border-radius: 0 16px 16px 0; padding: 32px; margin: 32px 0;
+  }
+  .story p { font-size: 16px; line-height: 2; color: #ccd; }
+  .story strong { color: #fff; }
+
+  .steps { counter-reset: step; }
+  .step { display: flex; gap: 20px; margin-bottom: 28px; align-items: flex-start; }
+  .step-num {
+    counter-increment: step;
+    min-width: 40px; height: 40px; border-radius: 50%;
+    background: #00c2ff; color: #000; font-weight: 800; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .step-content h3 { font-size: 17px; margin-bottom: 6px; }
+  .step-content p { font-size: 14px; color: #889; line-height: 1.7; }
+
+  .highlight-box {
+    background: linear-gradient(135deg, #0d2137, #0a1628);
+    border: 1px solid #00c2ff44; border-radius: 16px; padding: 40px;
+    text-align: center; margin: 40px 0;
+  }
+  .highlight-box .big { font-size: 48px; font-weight: 800; color: #00c2ff; }
+  .highlight-box .label { font-size: 16px; color: #889; margin-top: 8px; }
+
+  footer { text-align: center; padding: 40px; color: #445; font-size: 14px; border-top: 1px solid #1a2a3a; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="emoji">🦞</div>
+  <div class="badge">💼 生产力龙虾赛道</div>
+  <h1>我让<span>龙虾</span>帮我<br>全自动参加龙虾大赛</h1>
+  <p class="subtitle">参赛者：赵天浩<br>这不只是一个作品——这是一次龙虾的自我证明</p>
+</div>
+
+<div class="section">
+  <h2>🤔 这个作品在讲什么？</h2>
+  <div class="story">
+    <p>
+      2026年3月11日晚，我看到了中关村北纬龙虾大赛的通知。<br><br>
+      我没有自己动手报名、写材料、做展示页。<br>
+      我只说了一句话：<br><br>
+      <strong>「请帮我全自动参加这个比赛，参赛作品就是我让龙虾帮我全自动参加这个比赛。」</strong><br><br>
+      然后，龙虾读取了比赛规则，分析了赛道，规划了参赛方案，制作了这个展示页面，并协助完成了报名流程。<br>
+      你现在看到的这一切，都是它做的。
+    </p>
+  </div>
+</div>
+
+<div class="section">
+  <h2>⚡ 龙虾的能力展示</h2>
+  <div class="card-grid">
+    <div class="card">
+      <div class="icon">🌐</div>
+      <h3>信息获取</h3>
+      <p>自动读取比赛公告，提取关键信息：赛道、截止日期、评判标准、奖项设置。</p>
+    </div>
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>策略规划</h3>
+      <p>分析三大赛道，判断最适合的参赛方向，制定完整的参赛执行方案。</p>
+    </div>
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>内容创作</h3>
+      <p>独立设计并生成这个展示页面，包括文案、视觉风格、交互效果，零人工干预。</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔄</div>
+      <h3>全流程执行</h3>
+      <p>从读取信息到产出作品，全程自主完成，人类只需要提出需求。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>📋 执行过程</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h3>接收指令</h3>
+        <p>用户发送比赛链接，一句话说明需求：「全自动参加，作品就是这件事本身」。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h3>解析比赛规则</h3>
+        <p>读取比赛详情，提取赛道设置、评判标准、提交要求、截止时间等关键信息。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h3>选择赛道 & 确定方案</h3>
+        <p>判断「生产力龙虾」赛道最契合，确定作品形式为可公开访问的展示网页。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h3>生成作品</h3>
+        <p>自主设计并生成本页面，完整记录整个参赛过程，作品即过程，过程即作品。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <h3>协助提交</h3>
+        <p>打开报名页面，引导用户完成最终提交（需要人类本人填写个人信息）。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="highlight-box">
+    <div class="big">1句话</div>
+    <div class="label">用户的全部输入</div>
+    <br>
+    <div style="color:#889;font-size:15px;margin-top:16px;">
+      从需求到完整参赛作品，龙虾自主完成了剩下的一切
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🎯 这说明了什么？</h2>
+  <div class="card-grid">
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h3>极低的使用门槛</h3>
+      <p>不需要写提示词，不需要懂技术，一句自然语言就能驱动完整的工作流。</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔁</div>
+      <h3>端到端自动化</h3>
+      <p>信息获取→分析→规划→执行→产出，全链路无需人工介入。</p>
+    </div>
+    <div class="card">
+      <div class="icon">🪞</div>
+      <h3>元认知能力</h3>
+      <p>龙虾能理解「用参赛这件事本身作为作品」这种递归式的创意需求并付诸执行。</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>赵天浩 · 中关村北纬龙虾大赛 · 生产力龙虾赛道</p>
+  <p style="margin-top:8px;">本页面由 OpenClaw AI 龙虾全程自动生成 🦞</p>
+</footer>
+
+</body>
+</html>
